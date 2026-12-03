@@ -1,0 +1,384 @@
+/* ---------- Basic setup ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #262421;
+  color: white;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+h2 { font-size: 32px; text-align: center; margin-bottom: 10px; }
+
+
+
+/* ---------- Buttons ---------- */
+.btn {
+  padding: 10px 20px;
+  border: 2px solid #81b64c;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary { background: #81b64c; color: white; }
+.btn-primary:hover { background: #6a9a3b; }
+
+.btn-outline { background: transparent; color: #81b64c; }
+.btn-outline:hover { background: #81b64c; color: white; }
+
+.btn-large { padding: 14px 30px; font-size: 20px; }
+
+
+
+/* ---------- Navbar ---------- */
+.site-header {
+  background: #1f1e1b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #81b64c;
+}
+
+.logo-img { width: 36px; }
+
+.nav-links { display: flex; gap: 25px; }
+.nav-links a { color: #ccc; font-weight: bold; }
+.nav-links a:hover { color: white; }
+
+.auth-buttons { display: flex; gap: 10px; }
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+
+
+/* ---------- Hero ---------- */
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text, .hero-image { flex: 1; }
+.hero-tag { color: #81b64c; }
+.hero h1 { font-size: 50px; line-height: 1.2; margin: 10px 0; }
+.hero-sub { color: #bbb; font-size: 18px; margin-bottom: 25px; }
+.hero-buttons { display: flex; gap: 15px; }
+
+.hero-image img {
+  height: 360px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+
+/* ---------- Chessboard ---------- */
+.preview {
+  background: #1f1e1b;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-sub { color: #bbb; margin-bottom: 30px; }
+
+.preview-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.chessboard {
+  width: 400px;
+  height: 400px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+}
+
+.square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.light { background: #eeeed2; }
+.dark { background: #769656; }
+.selected { background: #f6f669; }
+.white-piece { color: white; text-shadow: 0 0 3px black, 0 0 3px black; }
+.black-piece { color: black; }
+
+.game-info {
+  background: #302e2b;
+  padding: 25px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+.game-info p { margin-bottom: 20px; }
+
+
+
+/* ---------- Features ---------- */
+.features {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #302e2b;
+  padding: 25px 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-6px); }
+
+.card-icon { font-size: 45px; color: #81b64c; }
+.card h3 { margin: 10px 0; }
+.card p { color: #bbb; font-size: 15px; margin-bottom: 15px; }
+.card-link { color: #81b64c; }
+
+
+
+/* ---------- Call to action ---------- */
+.cta {
+  background: #81b64c;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cta p { font-size: 18px; margin-bottom: 25px; }
+.cta .btn-primary { background: #262421; border-color: #262421; }
+
+
+
+
+/* ---------- Footer ---------- */
+.site-footer { background: #1f1e1b; padding: 50px 20px 20px; }
+
+.footer-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.footer-brand p, .footer-col a { color: #aaa; }
+.footer-col h4 { margin-bottom: 10px; }
+.footer-col li { margin-bottom: 6px; }
+.footer-col a:hover { color: #81b64c; }
+.social-icons { display: flex; gap: 15px; font-size: 22px; }
+
+.copyright {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+
+
+/* ---------- Popup ---------- */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal[hidden] { display: none; }
+
+.modal-box {
+  background: #302e2b;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-box p { margin-bottom: 20px; }
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+
+/* ---------- Tablet and phone(upto 768px) ---------- */
+@media (max-width: 768px) {
+
+  /* navbar */
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 2;
+  }
+
+  .auth-buttons {
+    order: 1;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    order: 3;
+    padding-top: 15px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  /* hero */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    height: 260px;
+  }
+
+  /* chessboard */
+  .preview-wrapper {
+    flex-direction: column;
+  }
+
+  .chessboard {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .game-info {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  /* cards and footer */
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+
+
+
+/* ---------- Small phones upto 480px ---------- */
+@media (max-width: 480px) {
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .btn-large {
+    padding: 12px 24px;
+    font-size: 18px;
+  }
+
+  .square {
+    font-size: 22px;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

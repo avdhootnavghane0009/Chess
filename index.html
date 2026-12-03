@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knightly | Play Chess Online</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Font Awesome: only used for the social icons in the footer -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">
+       <img src="/images/dw11-noon-ning-29-01-a-job97.jpg" alt="Knightly logo" class="logo-img">
+       <span>Knightly</span>
+     </a>
+
+      <!-- Hamburger button: only visible on mobile (CSS will handle that) -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+     <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Play</a></li>
+        <li><a href="#features">Puzzles</a></li>
+        <li><a href="#features">Learn</a></li>
+        <li><a href="#features">Tournaments</a></li>
+        <li><a href="#preview">Board</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+        <button class="btn btn-outline" id="loginBtn">Log In</button>
+        <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+    </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- 1. HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="hero-tag">♟ Free to play. Easy to learn.</p>
+    <h1>Play Chess Online<br>with the World</h1>
+    <p class="hero-sub">
+      Challenge players, solve puzzles and sharpen your mind,
+      one move at a time.
+    </p>
+    <div class="hero-buttons">
+      <button class="btn btn-primary btn-large" id="playNowBtn">Play Now</button>
+      <a href="#preview" class="btn btn-outline btn-large">See the Board</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="/images/chess.jpeg" alt="Chess pieces on a wooden board">
+  </div>
+</section>
+
+    <!-- 2. CHESSBOARD PREVIEW -->
+    <section class="preview" id="preview">
+        <h2>Try the Board</h2>
+            <p class="section-sub">Click a piece to select it, then click a square to move it.</p>
+
+            <div class="preview-wrapper">
+        <!-- JavaScript will generate the 64 squares inside this div -->
+                <div class="chessboard" id="chessboard"></div>
+
+                <div class="game-info">
+                  <h3>Game Status</h3>
+                  <p id="statusMessage">Click a piece to begin.</p>
+                  <button class="btn btn-outline" id="resetBoardBtn">Reset Board</button>
+                 </div>
+            </div>
+    </section>
+
+        <!-- 3. FEATURES -->
+    <section class="features" id="features">
+        <h2>Everything You Need to Improve</h2>
+
+        <div class="card-container">
+            <article class="card">
+                <div class="card-icon">♞</div>
+                <h3>Play Online</h3>
+                <p>Match with players of your level and play rapid, blitz or bullet games.</p>
+                <a href="#" class="card-link" data-feature="Play Online">Start playing →</a>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">♜</div>
+                <h3>Puzzles</h3>
+                <p>Train your tactics with thousands of puzzles, from easy to brain-melting.</p>
+                <a href="#" class="card-link" data-feature="Puzzles">Solve puzzles →</a>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">♝</div>
+                <h3>Lessons</h3>
+                <p>Learn openings, endgames and strategy with simple step-by-step lessons.</p>
+                <a href="#" class="card-link" data-feature="Lessons">Start learning →</a>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">♛</div>
+                <h3>Tournaments</h3>
+                <p>Join daily events and compete for the top spot on the leaderboard.</p>
+                <a href="#" class="card-link" data-feature="Tournaments">View events →</a>
+            </article>
+      </div>
+    </section>
+
+        <!-- 4. CALL TO ACTION -->
+    <section class="cta">
+        <h2>Ready to Make Your Move?</h2>
+        <p>Create a free account and join thousands of players today.</p>
+        <button class="btn btn-primary btn-large" id="ctaBtn">Create Free Account</button>
+    </section>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>♞ Knightly</h3>
+                <p>A student project inspired by Chess.com.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                <li><a href="#home">Play</a></li>
+                <li><a href="#features">Puzzles</a></li>
+                <li><a href="#features">Lessons</a></li>
+                <li><a href="#features">Tournaments</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                 
+                    
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 Knightly. Made by Avdhoot Navghane for an educational assignment.</p>
+    </footer>
+
+    <!-- POPUP (hidden until JS shows it) -->
+    <div class="modal" id="modal" hidden>
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+            <h3 id="modalTitle">Title</h3>
+            <p id="modalText">Message</p>
+            <button class="btn btn-primary" id="modalOk">Got it</button>
+        </div>
+    </div>
+
+  <script src="/java script/script.js"></script>
+</body>
+</html>
